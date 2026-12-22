@@ -1,0 +1,17 @@
+MANIKANTA PORTFOLIO CERTIFICATE UPDATE
+
+This update contains:
+- Updated index.html with a Certificates Gallery section
+- assets/certificates/ with six certificate files and preview images
+
+HOW TO APPLY TO YOUR EXISTING GITHUB REPOSITORY
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository: Manikanta-portfolio.
+3. Replace the existing root index.html with the index.html from this ZIP (same root level).
+4. Upload the complete certificates folder into your existing root assets folder, so the final paths are:
+   assets/certificates/...
+5. Do not delete or replace your existing style.css, script.js, profile.webp, or resume PDF.
+6. Commit the changes to the main branch. Vercel should deploy the update automatically if the repository integration is connected.
+7. Open https://nallani.vercel.app and refresh after deployment is Ready.
+
+The existing site navigation already has a Certifications link. The new gallery uses that section anchor.
